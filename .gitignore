@@ -30,5 +30,6 @@ rrule-*.tar
 /native/*/target
 /target
 
-# checksum file should only be included in Hex packages
-checksum-*.exs
+# Unlike upstream, checksum-*.exs is tracked in git here: this fork is
+# consumed as a git dependency, and RustlerPrecompiled requires the checksum
+# file to be present in the dep's source tree.
