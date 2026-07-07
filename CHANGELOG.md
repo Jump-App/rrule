@@ -9,3 +9,7 @@
 ## 0.6.1
 
 - Bump Rustler
+## 0.7.1 (Jump-App fork)
+
+- Adds `aarch64-unknown-linux-musl` to the precompiled NIF targets (Alpine on ARM)
+- Precompiled assets are now downloaded from the Jump-App/rrule fork's releases
